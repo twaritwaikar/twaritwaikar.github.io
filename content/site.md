@@ -12,7 +12,7 @@ status_label: ADX
 location_short: HYD
 home_focus_label: CURRENT FOCUS
 home_highlights:
+  - AUTOMATED ENG
   - CODE SEARCH
   - AI DEV-XP
-  - CONTEXT ENG
 ---
